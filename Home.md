@@ -1,1 +1,1 @@
-Welcome to the FamousDistances wiki!
+Welcome to the FamousDistances wiki! The tutorial is located under the Tutorial page!
